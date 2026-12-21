@@ -1,0 +1,10 @@
+# Overrides loaded after config/global_localization.yaml by docker/run_demo.sh.
+# Paths are appended by the node to the package path (rospack find outram), so they are
+# written relative to /catkin_ws/src/outram and resolve to the data mounted at /data.
+enable_visualization: false
+scan_path: /../../../data/bin
+label_path: /../../../data/label
+gt_file_path: /../../../data/pose.txt
+viz_map_file_path: /../../../data/GlobalFullMapSpar.pcd
+cluster_map_path: /../../../data/semantic_cluster_map/cluster_map.pcd
+cluster_map_cov_file_path: /../../../data/semantic_cluster_map/covariances.bin
